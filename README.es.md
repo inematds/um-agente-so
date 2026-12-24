@@ -116,6 +116,35 @@ Límite: las listas de palabras de `podar.py` están en portugués, para skills 
 
 Prueba A/B a ciegas (notas de reunión, `claude-sonnet-5-5`): con skills 12,1 s y 160 palabras; sin ninguna skill 10,6 s y 112 palabras. Las dos entregaron quién hace qué y el plazo, y la skill antigua (`ata-reuniao`) ni siquiera se siguió. Detalles en [`exemplos/prova-real.md`](exemplos/prova-real.md) (en portugués).
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Necesitas tener ya la suscripción de Claude Code o de Codex; revisa el precio en el sitio oficial. El kit no cobra por uso: el mapa y la poda no gastan IA, y cada prueba a ciegas gasta dos respuestas de tu suscripción de Claude.
+
+- **🧠 IA:** Propone el plan para juntar los agentes, convierte tareas en skills, revisa skills de fuera y responde a la prueba. Todo gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** El mapa.py cuenta agentes, skills y reglas repetidas. El podar.py muestra lo que se puede recortar. Los dos corren en tu computadora, sin IA y sin internet.
+
+## Qué incluye el kit
+
+Este kit te ayuda a cambiar varios agentes por uno solo con muchas skills (carpetas con instrucciones para una tarea) y a probar si cada skill todavía ayuda. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Mapa de tus agentes](mapa.py)**: cuenta tus carpetas de agente y tus skills, y muestra las reglas repetidas y cuántas descripciones son demasiado cortas.
+- **[Prueba a ciegas](ab.py)**: ejecuta la misma tarea con y sin skills en Claude Code y muestra las respuestas como A y B, para que elijas.
+- **[Ayudante de poda](podar.py)**: separa, en cada skill, los pasos que quizá se puedan recortar de lo que solo tú sabes. Funciona mejor en portugués.
+- **[Pedido para juntar agentes](prompts/juntar-agentes.txt)**: le pide a la IA un plan que agrupa tus agentes y propone skills en su lugar, sin borrar ni mover nada.
+- **[Tres pedidos para crear skills](prompts)**: convierten en skill tus buenos ejemplos, una tarea hecha junto con la IA o una grabación de tu pantalla.
+- **[Revisión de skill externa](prompts/conferir-skill-de-fora.txt)**: le pide a la IA que lea una skill de terceros, señale los riesgos y diga si conviene instalarla, adaptarla o dejarla de lado.
+- **[Cuatro modelos de skill](modelos)**: dan un punto de partida para un paso a paso, la consulta de tus datos, el material de la marca y la definición de un término.
+
+**Lo que viene incluido**
+
+- **[Skills de ejemplo](exemplos/seis-niveis)**: muestran, en una imprenta ficticia, un correo que mejora con correcciones, skills que se combinan y una inflada.
+- **[Prueba real (en portugués)](exemplos/prova-real.md)**: cuenta lo que el mapa y la prueba a ciegas mostraron cuando INEMA ejecutó el kit en su propia computadora.
+- **[Prueba lista para ver](exemplos/resultado-ab)**: trae las dos respuestas de una prueba ya hecha con notas de reunión, lado a lado, para que las compares.
+- **[Proyecto de práctica](exemplos/projeto-teste)**: ofrece notas de reunión y una skill antigua para que experimentes la prueba antes de usar tu trabajo.
+- **[Pruebas de los programas](tests)**: verifican si los tres programas del kit siguen funcionando como se espera.
+
 ---
 
 ## Instalación técnica

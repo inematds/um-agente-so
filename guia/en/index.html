@@ -264,7 +264,7 @@
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Sections">
-    <a href="#jeitos">3 parts</a><a href="#importantes">Concerns</a><a href="#comecar">Try it</a><a href="#video">Video</a><a href="#prova">Measured</a><a href="#niveis">6 levels</a>
+    <a href="#jeitos">3 parts</a><a href="#importantes">Concerns</a><a href="#kit">What’s in the kit</a><a href="#comecar">Try it</a><a href="#video">Video</a><a href="#prova">Measured</a><a href="#niveis">6 levels</a>
   </nav>
   <span class="lang" aria-label="Language">
     <a href="../" hreflang="pt-BR">PT</a>
@@ -303,7 +303,7 @@
 
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
-  <p class="kicker">In one sentence</p>
+  <p class="kicker">What this kit is for</p>
   <p class="frase"><strong>You want to correct the AI once and see the fix work in every task.</strong> Anthropic, the maker of Claude, recommends one general agent and many skills: the model is the processor, the agent is the operating system and the skills are the apps. A skill is a folder with instructions for one task, which the agent opens only when needed. This free kit makes the switch in three parts:</p>
   <ul class="tres-j">
     <li><b>count your agents</b>: the map shows how many you created and what repeats;</li>
@@ -534,6 +534,28 @@
 </div></section>
 
 <!-- ========== ANTES DE INSTALAR ========== -->
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free. You need to already have a Claude Code or Codex subscription; check the price on the official site. The kit doesn't charge for use: the map and the pruning use no AI, and each blind test uses two responses from your Claude subscription.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Proposes the plan to merge the agents, turns tasks into skills, checks outside skills and answers the test. All of it uses your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>mapa.py counts agents, skills and repeated rules. podar.py shows what you can cut. Both run on your computer, with no AI and no internet.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Paste the request and let the AI download the kit</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model of the open session</td></tr>
+<tr><td data-l="Step">Count agents, skills and repeated rules</td><td data-l="Who does it">⚙️ Program mapa.py</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">uses no model</td></tr>
+<tr><td data-l="Step">Get the plan to merge the agents</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model of the open session</td></tr>
+<tr><td data-l="Step">Do the task once and make it a skill</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model of the open session</td></tr>
+<tr><td data-l="Step">Check an outside skill before you install it</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model of the open session</td></tr>
+<tr><td data-l="Step">See what you can cut from a skill</td><td data-l="Who does it">⚙️ Program podar.py</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">uses no model</td></tr>
+<tr><td data-l="Step">Test the same task with and without skills</td><td data-l="Who does it">🧠 Claude, called by ab.py</td><td data-l="What it uses">your plan's limit (two responses)</td><td data-l="Where to change the model"><code>--modelo</code></td></tr>
+<tr><td data-l="Step">Read the two responses and pick the better one</td><td data-l="Who does it">🙋 You</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">uses no model</td></tr>
+</table></div>
+<p class="cu-n">The blind test only works with Claude Code; without the <code>--modelo</code> option, it uses your Claude Code's default model, and long tasks use more of the limit.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
   <p class="kicker">Before you install</p>
   <h2>What you need, and what the kit doesn't promise</h2>
@@ -558,6 +580,36 @@
 </div></section>
 
 <!-- ========== NA PRÁTICA ========== -->
+<section id="kit"><div class="wrap">
+<p class="kicker">What’s in the kit</p>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you replace several agents with one that has many skills (folders with instructions for one task) and test whether each skill still helps. You get everything in the list below. The kit is free and lives in a single folder; the blind test uses two responses from your Claude subscription per task.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main parts</h3>
+<ul class="lista sim">
+<li><div><strong>Map of your agents</strong><span>counts your agent folders and your skills, and shows repeated rules and how many descriptions are too short.</span></div></li>
+<li><div><strong>Blind test</strong><span>runs the same task with and without skills in Claude Code and shows the responses as A and B, for you to choose.</span></div></li>
+<li><div><strong>Pruning helper</strong><span>separates, in each skill, the steps you might be able to cut from what only you know. Works best in Portuguese.</span></div></li>
+<li><div><strong>Request to merge agents</strong><span>asks the AI for a plan that groups your agents and proposes skills to take their place, without deleting or moving anything.</span></div></li>
+<li><div><strong>Three requests to create skills</strong><span>turn your good examples, a task done together with the AI or a recording of your screen into a skill.</span></div></li>
+<li><div><strong>Outside skill check</strong><span>asks the AI to read a third-party skill, point out risks and say whether it's worth installing, adapting or leaving aside.</span></div></li>
+<li><div><strong>Four skill templates</strong><span>give you a starting point for a step-by-step, a lookup of your data, brand material and the definition of a term.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Example skills</strong><span>show, in a fictional print shop, an email that improves with corrections, skills that combine and a bloated one.</span></div></li>
+<li><div><strong>Real-world proof (in Portuguese)</strong><span>tells what the map and the blind test showed when INEMA ran the kit on its own computer.</span></div></li>
+<li><div><strong>Ready-to-view test</strong><span>brings the two responses from a test already done with meeting notes, side by side, for you to compare.</span></div></li>
+<li><div><strong>Practice project</strong><span>offers meeting notes and an old skill for you to try the test before using your own work.</span></div></li>
+<li><div><strong>Program tests</strong><span>check whether the kit's three programs keep working as expected.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap"><div class="col">
   <p class="kicker">Try it</p>
   <h2>To start, paste this request into your AI</h2>

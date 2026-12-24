@@ -116,6 +116,35 @@ Limit: the word lists in `podar.py` are in Portuguese, for skills written in sen
 
 Blind A/B test (meeting notes, `claude-sonnet-5-5`): with skills 12.1 s and 160 words; without any skill 10.6 s and 112 words. Both delivered who does what and the deadline, and the old skill (`ata-reuniao`) wasn't even followed. Details in [`exemplos/prova-real.md`](exemplos/prova-real.md) (in Portuguese).
 
+## How much it costs
+
+The guide and the kit are free. You need to already have a Claude Code or Codex subscription; check the price on the official site. The kit doesn't charge for use: the map and the pruning use no AI, and each blind test uses two responses from your Claude subscription.
+
+- **🧠 AI:** Proposes the plan to merge the agents, turns tasks into skills, checks outside skills and answers the test. All of it uses your plan's limit.
+- **⚙️ Software, no AI:** mapa.py counts agents, skills and repeated rules. podar.py shows what you can cut. Both run on your computer, with no AI and no internet.
+
+## What’s in the kit
+
+This kit helps you replace several agents with one that has many skills (folders with instructions for one task) and test whether each skill still helps. Here’s what you get:
+
+**The main parts**
+
+- **[Map of your agents](mapa.py)**: counts your agent folders and your skills, and shows repeated rules and how many descriptions are too short.
+- **[Blind test](ab.py)**: runs the same task with and without skills in Claude Code and shows the responses as A and B, for you to choose.
+- **[Pruning helper](podar.py)**: separates, in each skill, the steps you might be able to cut from what only you know. Works best in Portuguese.
+- **[Request to merge agents](prompts/juntar-agentes.txt)**: asks the AI for a plan that groups your agents and proposes skills to take their place, without deleting or moving anything.
+- **[Three requests to create skills](prompts)**: turn your good examples, a task done together with the AI or a recording of your screen into a skill.
+- **[Outside skill check](prompts/conferir-skill-de-fora.txt)**: asks the AI to read a third-party skill, point out risks and say whether it's worth installing, adapting or leaving aside.
+- **[Four skill templates](modelos)**: give you a starting point for a step-by-step, a lookup of your data, brand material and the definition of a term.
+
+**What comes with it**
+
+- **[Example skills](exemplos/seis-niveis)**: show, in a fictional print shop, an email that improves with corrections, skills that combine and a bloated one.
+- **[Real-world proof (in Portuguese)](exemplos/prova-real.md)**: tells what the map and the blind test showed when INEMA ran the kit on its own computer.
+- **[Ready-to-view test](exemplos/resultado-ab)**: brings the two responses from a test already done with meeting notes, side by side, for you to compare.
+- **[Practice project](exemplos/projeto-teste)**: offers meeting notes and an old skill for you to try the test before using your own work.
+- **[Program tests](tests)**: check whether the kit's three programs keep working as expected.
+
 ---
 
 ## Technical setup

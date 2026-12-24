@@ -266,7 +266,7 @@
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Seções">
-    <a href="#jeitos">3 partes</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#prova">Medido</a><a href="#niveis">6 níveis</a>
+    <a href="#jeitos">3 partes</a><a href="#importantes">Questões</a><a href="#kit">O que vem no kit</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#prova">Medido</a><a href="#niveis">6 níveis</a>
   </nav>
   <span class="lang" aria-label="Idioma">
     <a class="on" href="./" aria-current="true" hreflang="pt-BR">PT</a>
@@ -305,7 +305,7 @@
 
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
-  <p class="kicker">Em uma frase</p>
+  <p class="kicker">Para que serve este kit</p>
   <p class="frase"><strong>Você quer corrigir a IA uma vez e ver a correção valer em todas as tarefas.</strong> A Anthropic, que faz o Claude, recomenda um agente geral e muitas skills: o modelo é o processador, o agente é o sistema operacional e as skills são os aplicativos. Skill é uma pasta com instruções para uma tarefa, que o agente abre só quando precisa. Este kit gratuito faz a troca em três partes:</p>
   <ul class="tres-j">
     <li><b>conte seus agentes</b>: o mapa mostra quantos você criou e o que se repete;</li>
@@ -536,6 +536,28 @@
 </div></section>
 
 <!-- ========== ANTES DE INSTALAR ========== -->
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">Quanto custa</p>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são gratuitos. Você precisa já ter a assinatura do Claude Code ou do Codex; confira o preço no site oficial. O kit não cobra por uso: o mapa e a poda não gastam IA, e cada teste às cegas gasta duas respostas da sua assinatura do Claude.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Propõe o plano para juntar os agentes, transforma tarefas em skills, confere skills de fora e responde ao teste. Tudo gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O mapa.py conta agentes, skills e regras repetidas. O podar.py mostra o que dá para cortar. Os dois rodam no seu computador, sem IA e sem internet.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Colar o pedido e deixar a IA baixar o kit</td><td data-l="Quem faz">🧠 IA da sua assinatura</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Contar agentes, skills e regras repetidas</td><td data-l="Quem faz">⚙️ Programa mapa.py</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Receber o plano para juntar os agentes</td><td data-l="Quem faz">🧠 IA da sua assinatura</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Fazer a tarefa uma vez e virar skill</td><td data-l="Quem faz">🧠 IA da sua assinatura</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Conferir uma skill de fora antes de instalar</td><td data-l="Quem faz">🧠 IA da sua assinatura</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Ver o que dá para cortar numa skill</td><td data-l="Quem faz">⚙️ Programa podar.py</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Testar a mesma tarefa com e sem skills</td><td data-l="Quem faz">🧠 Claude, chamado pelo ab.py</td><td data-l="O que gasta">limite do seu plano (duas respostas)</td><td data-l="Onde se troca o modelo"><code>--modelo</code></td></tr>
+<tr><td data-l="Etapa">Ler as duas respostas e escolher a melhor</td><td data-l="Quem faz">🙋 Você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">O teste às cegas só funciona com o Claude Code; sem a opção <code>--modelo</code>, ele usa o modelo padrão do seu Claude Code, e tarefas longas gastam mais do limite.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
   <p class="kicker">Antes de instalar</p>
   <h2>O que você precisa ter, e o que o kit não promete</h2>
@@ -560,6 +582,36 @@
 </div></section>
 
 <!-- ========== NA PRÁTICA ========== -->
+<section id="kit"><div class="wrap">
+<p class="kicker">O que vem no kit</p>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você trocar vários agentes por um só com muitas skills (pastas com instruções para uma tarefa) e testar se cada skill ainda ajuda. Para isso, você recebe tudo o que está na lista abaixo. O kit é grátis e fica numa pasta só; o teste às cegas gasta duas respostas da sua assinatura do Claude por tarefa.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Mapa dos seus agentes</strong><span>conta suas pastas de agente e suas skills, e mostra regras repetidas e quantas descrições estão curtas demais.</span></div></li>
+<li><div><strong>Teste às cegas</strong><span>roda a mesma tarefa com e sem skills no Claude Code e mostra as respostas como A e B, para você escolher.</span></div></li>
+<li><div><strong>Ajudante de poda</strong><span>separa, em cada skill, os passos que talvez dê para cortar do que só você sabe. Funciona melhor em português.</span></div></li>
+<li><div><strong>Pedido para juntar agentes</strong><span>pede à IA um plano que agrupa seus agentes e propõe skills no lugar deles, sem apagar nem mover nada.</span></div></li>
+<li><div><strong>Três pedidos para criar skills</strong><span>transformam em skill os seus bons exemplos, uma tarefa feita junto com a IA ou uma gravação da sua tela.</span></div></li>
+<li><div><strong>Conferência de skill de fora</strong><span>pede à IA que leia uma skill de terceiros, aponte riscos e diga se vale instalar, adaptar ou deixar de lado.</span></div></li>
+<li><div><strong>Quatro modelos de skill</strong><span>dão um ponto de partida para passo a passo, consulta aos seus dados, material da marca e definição de um termo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Skills de exemplo</strong><span>mostram, numa gráfica fictícia, um e-mail que melhora com correções, skills que se combinam e uma inchada.</span></div></li>
+<li><div><strong>Prova real</strong><span>conta o que o mapa e o teste às cegas mostraram quando o INEMA rodou o kit no próprio computador.</span></div></li>
+<li><div><strong>Teste pronto para ver</strong><span>traz as duas respostas de um teste já feito com notas de reunião, lado a lado, para você comparar.</span></div></li>
+<li><div><strong>Projeto de treino</strong><span>oferece notas de reunião e uma skill antiga para você experimentar o teste antes de usar o seu trabalho.</span></div></li>
+<li><div><strong>Testes dos programas</strong><span>conferem se os três programas do kit continuam funcionando como o esperado.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap"><div class="col">
   <p class="kicker">Na prática</p>
   <h2>Para começar, cole este pedido na sua IA</h2>
